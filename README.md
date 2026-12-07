@@ -30,15 +30,36 @@ This is **advice, not automation**. The Brain doesn't see your CRM, send emails 
 
 ## Quick start: one URL
 
+**Claude:** [**Add to Claude**](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Armiqo%20Brain&connectorUrl=https%3A%2F%2Farmiqo.com%2Fmcp%2F) opens the add-connector form with the name and URL filled in. Click Add, then start a new chat.
+
+**Any other MCP client:** add this URL as a **remote Streamable HTTP MCP server**:
+
 ```text
 https://armiqo.com/mcp/
 ```
 
-Add this URL as a **remote Streamable HTTP MCP server** in your MCP-compatible AI client, then try:
+Check it works:
 
 ```text
-Use Armiqo Brain. Our client went quiet after a new VP joined.
-Renewal is in 90 days. What should we do this week?
+Use Armiqo Brain to list its modules.
+```
+
+Then try one of these:
+
+```text
+Use Armiqo Brain to plan this week: our client went quiet after a new VP joined and renewal is in 90 days.
+```
+
+```text
+Use Armiqo Brain to prepare a QBR outline for tomorrow: outcomes, risks and next-quarter decisions.
+```
+
+```text
+Use Armiqo Brain to check our churn risk: one champion, no exec sponsor, usage down 20%.
+```
+
+```text
+Use Armiqo Brain to frame an 8% rate increase for a long-term agency client.
 ```
 
 The setup UI depends on your AI client and plan. [Open the website for connection guidance](https://armiqo.com/brain/).

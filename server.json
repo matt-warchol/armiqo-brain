@@ -3,8 +3,12 @@
   "name": "io.github.matt-warchol/armiqo-brain",
   "title": "Armiqo Brain — Free B2B Account Management Playbook",
   "description": "Free founder-built MCP playbook for B2B client retention, renewals, growth and account planning.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "websiteUrl": "https://armiqo.com/brain/",
+  "repository": {
+    "url": "https://github.com/matt-warchol/armiqo-brain",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://armiqo.com/icon-192.png",
